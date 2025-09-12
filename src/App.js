@@ -8,8 +8,8 @@ function App() {
   const [weather, setWeather] = useState(null);
   const [error, setError] = useState("");
 
-  // Apna OpenWeather API key yaha daalna (jab active ho jaye)
-  const API_KEY = "71c7a39cdac8827d104b3a233bb2a2e7";
+  
+  const API_KEY = process.env,REACT_APP_WEATHER_API_KEY;
 
   const getWeather = async () => {
     if (!city) {
